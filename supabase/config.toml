@@ -1,0 +1,4 @@
+project_id = "hwcktydejbszzlfiwujs"
+
+[functions.claw-api]
+verify_jwt = false
